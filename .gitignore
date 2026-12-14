@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+*.pyc
+.vscode/
+dataset/WA_Fn-UseC_-Telco-Customer-Churn.csv
